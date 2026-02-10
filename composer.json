@@ -1,0 +1,18 @@
+{
+    "name": "mamsoom2206/weather-app",
+    "description": "My first PHP application",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "autoload": {
+        "psr-4": {
+            "Mamsoom2206\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Masoom",
+            "email": "masoom.haider@axelerant.com"
+        }
+    ]
+}
